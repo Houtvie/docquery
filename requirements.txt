@@ -1,0 +1,5 @@
+streamlit
+nltk
+pdfplumber
+scikit-learn
+numpy
